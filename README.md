@@ -13,4 +13,4 @@ One note per idea, with code where it helps.
 
 ---
 
-KialAI, Kaitar USA LLC
+© 2026 Kaitar USA LLC · KialAI is a brand of Kaitar USA LLC · [kaitarusa.com](https://kaitarusa.com)
